@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    Document   : Configuration.xml
+    Created on : February 27, 2004, 2:31 PM
+    Author     : Randy
+    Description:
+        Purpose of the document follows.
+-->
+
+<configuration>
+    <databaseDrivers>
+        <driver>
+            <driverName>sun.jdbc.odbc.JdbcOdbcDriver</driverName>
+            <location>System</location>
+            <protocol>jdbc</protocol>
+            <subprotocol>odbc</subprotocol>
+            <timeout>90</timeout>
+        </driver>
+        <driver>
+            <driverName>org.gjt.mm.mysql.Driver</driverName>
+            <location>C:/Program Files/j2sdk_nb/j2sdk1.4.2/jre/lib/ext/mysql-connector-java-3.0.9-stable/mysql-connector-java-3.0.9-stable-bin.jar</location>
+            <protocol>jdbc</protocol>
+            <subprotocol>mysql</subprotocol>
+            <timeout>90</timeout>
+        </driver>
+    </databaseDrivers>
+    <default>
+        <database>
+            <driverName>org.gjt.mm.mysql.Driver</driverName>
+            <location>C:/Program Files/j2sdk_nb/j2sdk1.4.2/jre/lib/ext/mysql-connector-java-3.0.9-stable/mysql-connector-java-3.0.9-stable-bin.jar</location>
+            <protocol>jdbc</protocol>
+            <subprotocol>mysql</subprotocol>
+            <timeout>90</timeout>
+            <URL>localhost</URL>
+            <port>0</port>
+            <name>test</name>
+            <username></username>
+            <password></password>
+        </database>
+    </default>
+</configuration>
